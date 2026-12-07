@@ -160,7 +160,7 @@ Before installing Python dependencies, you must install required system-level pa
 ## 🧰 Software Requirements
 
 - Raspberry Pi OS (64-bit recommended)
-- Python 3.10+
+- Python 3.11+
 - PyAudio
 - Vosk
 - eSpeak-NG
